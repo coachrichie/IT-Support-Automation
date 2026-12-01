@@ -50,6 +50,7 @@ Jede Automatisierung erhält einen eigenen Unterordner mit PowerShell-Skript und
 
 ### Windows Server
 
+- [Time Service Diagnostic Audit](Windows-Server/Time-Service-Diagnostic-Audit/) — Erfasst lokal und lesend W32Time-Dienststatus und die Diagnoseausgaben von `w32tm /query`, ohne Synchronisierung oder Konfiguration auszulösen.
 - [Local Administrators Membership Audit](Windows-Server/Local-Administrators-Membership-Audit/) — Inventarisiert direkte Mitglieder der lokalen Administratorengruppe auf Mitgliedsservern read-only über die sprachunabhängige Gruppen-SID.
 - [BitLocker Protection State Audit](Windows-Server/BitLocker-Protection-State-Audit/) — Inventarisiert lokal und read-only Verschlüsselungs- und Schutzstatus von BitLocker-Volumes, ohne Schlüssel oder Recovery Passwords auszugeben.
 - [Firewall Profile Health Audit](Windows-Server/Firewall-Profile-Health-Audit/) — Prüft die wirksamen Domain-, Private- und Public-Firewall-Profile lokal read-only auf Deaktivierung, offene Standard-Inbound-Aktion und Logging blockierter Pakete.
