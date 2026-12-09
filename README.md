@@ -50,6 +50,7 @@ Jede Automatisierung erhält einen eigenen Unterordner mit PowerShell-Skript und
 
 ### Windows Server
 
+- [SMB Signing Configuration Audit](Windows-Server/SMB-Signing-Configuration-Audit/) — Prüft lokal und read-only, ob SMB-Server- und SMB-Client-Signierung erforderlich sind und ob SMB1 serverseitig aktiviert ist.
 - [DNS Resolver Configuration Audit](Windows-Server/DNS-Resolver-Configuration-Audit/) — Inventarisiert DNS-Resolver aktiver lokaler Netzwerkadapter read-only und markiert bei optionaler Soll-Liste unerwartete Adressen.
 - [Event Log Capacity Audit](Windows-Server/Event-Log-Capacity-Audit/) — Inventarisiert lokal und lesend die konfigurierte Maximalgröße und den Modus zentraler Windows-Ereignisprotokolle, ohne Ereignisse zu lesen oder Logs zu verändern.
 - [Time Service Diagnostic Audit](Windows-Server/Time-Service-Diagnostic-Audit/) — Erfasst lokal und lesend W32Time-Dienststatus und die Diagnoseausgaben von `w32tm /query`, ohne Synchronisierung oder Konfiguration auszulösen.
