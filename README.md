@@ -92,6 +92,7 @@ Jede Automatisierung erhält einen eigenen Unterordner mit PowerShell-Skript und
 
 ### Microsoft Defender
 
+- [Antivirus Signature Freshness Audit](Defender/Signature-Freshness-Audit/) — Bewertet das lokal gemeldete Alter der Defender-Antivirussignaturen und kennzeichnet fehlende oder nicht lesbare Statusdaten.
 - [Device Health & Risk Audit](Defender/Device-Health-Risk-Audit/) — Priorisiert inaktive Geräte, Sensor-Kommunikationsprobleme sowie erhöhte Risk- und Exposure-Werte aus der Defender-for-Endpoint-Machine-API, ohne Remediation auszulösen.
 
 ### Microsoft Azure
