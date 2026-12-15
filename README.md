@@ -50,6 +50,7 @@ Jede Automatisierung erhält einen eigenen Unterordner mit PowerShell-Skript und
 
 ### Windows Server
 
+- [RDP NLA Configuration Audit](Windows-Server/RDP-NLA-Configuration-Audit/) — Bewertet lokal und lesend, ob Remote Desktop aktiviert und Network Level Authentication gefordert ist; Policy-Werte haben Vorrang.
 - [DHCP Scope Utilization Audit](Windows-Server/DHCP-Scope-Utilization-Audit/) — Bewertet die IPv4-Adresspool-Auslastung eines DHCP-Servers lesend mit Warn- und Kritisch-Schwellen und exportiert CSV, JSON und Log.
 - [SMB Signing Configuration Audit](Windows-Server/SMB-Signing-Configuration-Audit/) — Prüft lokal und read-only, ob SMB-Server- und SMB-Client-Signierung erforderlich sind und ob SMB1 serverseitig aktiviert ist.
 - [DNS Resolver Configuration Audit](Windows-Server/DNS-Resolver-Configuration-Audit/) — Inventarisiert DNS-Resolver aktiver lokaler Netzwerkadapter read-only und markiert bei optionaler Soll-Liste unerwartete Adressen.
