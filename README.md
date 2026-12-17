@@ -50,6 +50,7 @@ Jede Automatisierung erhält einen eigenen Unterordner mit PowerShell-Skript und
 
 ### Windows Server
 
+- [SMB Share Encryption Audit](Windows-Server/SMB-Share-Encryption-Audit/) — Inventarisiert lokal und lesend die konfigurierte SMB-Verschlüsselungspflicht je Freigabe und exportiert CSV, JSON und Log.
 - [WinRM Service Authentication Audit](Windows-Server/WinRM-Service-Authentication-Audit/) — Bewertet lokal und lesend, ob der WinRM-Dienst unverschlüsselte Nachrichten und Basic-Authentifizierung zulässt.
 - [RDP NLA Configuration Audit](Windows-Server/RDP-NLA-Configuration-Audit/) — Bewertet lokal und lesend, ob Remote Desktop aktiviert und Network Level Authentication gefordert ist; Policy-Werte haben Vorrang.
 - [DHCP Scope Utilization Audit](Windows-Server/DHCP-Scope-Utilization-Audit/) — Bewertet die IPv4-Adresspool-Auslastung eines DHCP-Servers lesend mit Warn- und Kritisch-Schwellen und exportiert CSV, JSON und Log.
