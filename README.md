@@ -50,6 +50,7 @@ Jede Automatisierung erhält einen eigenen Unterordner mit PowerShell-Skript und
 
 ### Windows Server
 
+- [Legacy TLS Registry Audit](Windows-Server/Legacy-TLS-Registry-Audit/) — Inventarisiert lokal und lesend explizite Schannel-Werte für TLS 1.0/1.1 auf Client- und Serverseite, ohne fehlende Werte als wirksamen Zustand zu interpretieren.
 - [SMB Share Encryption Audit](Windows-Server/SMB-Share-Encryption-Audit/) — Inventarisiert lokal und lesend die konfigurierte SMB-Verschlüsselungspflicht je Freigabe und exportiert CSV, JSON und Log.
 - [WinRM Service Authentication Audit](Windows-Server/WinRM-Service-Authentication-Audit/) — Bewertet lokal und lesend, ob der WinRM-Dienst unverschlüsselte Nachrichten und Basic-Authentifizierung zulässt.
 - [RDP NLA Configuration Audit](Windows-Server/RDP-NLA-Configuration-Audit/) — Bewertet lokal und lesend, ob Remote Desktop aktiviert und Network Level Authentication gefordert ist; Policy-Werte haben Vorrang.
