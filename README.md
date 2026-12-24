@@ -50,6 +50,7 @@ Jede Automatisierung erhält einen eigenen Unterordner mit PowerShell-Skript und
 
 ### Windows Server
 
+- [Hyper-V Checkpoint Age Audit](Windows-Server/Hyper-V-Checkpoint-Age-Audit/) — Inventarisiert lokale VM-Checkpoints lesend und meldet alte oder zeitlich auffällige Einträge in CSV, JSON und Log.
 - [DNS Zone Transfer Configuration Audit](Windows-Server/DNS-Zone-Transfer-Configuration-Audit/) — Bewertet lokal und lesend Zonentransfer-Einstellungen primärer DNS-Zonen und exportiert CSV, JSON und Log ohne Zoneninhalte oder Sekundärserver-Adressen.
 - [Legacy TLS Registry Audit](Windows-Server/Legacy-TLS-Registry-Audit/) — Inventarisiert lokal und lesend explizite Schannel-Werte für TLS 1.0/1.1 auf Client- und Serverseite, ohne fehlende Werte als wirksamen Zustand zu interpretieren.
 - [SMB Share Encryption Audit](Windows-Server/SMB-Share-Encryption-Audit/) — Inventarisiert lokal und lesend die konfigurierte SMB-Verschlüsselungspflicht je Freigabe und exportiert CSV, JSON und Log.
